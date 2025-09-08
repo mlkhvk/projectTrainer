@@ -1,0 +1,244 @@
+.lobby-container {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  padding: 15px;
+}
+
+.themes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 25px;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.theme-button {
+  padding: 14px 12px;
+  font-size: 14px;
+  font-weight: 400;
+  background-color: #1D1816;
+  color: #D5D5D5;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.theme-button:active {
+  transform: scale(0.98);
+  background-color: #2a2220;
+}
+
+.first-text {
+  color: #D5D5D5;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  animation: fadeInDown 0.8s ease-out;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.second-text {
+  color: #D5D5D5;
+  margin-bottom: 20px;
+  animation: fadeIn 1s ease-out 0.3s both;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.description {
+  background-color: #D5D5D5;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 0 auto 20px;
+  max-width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-size: 14px;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.description-text {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.theme-button:last-child {
+  grid-column: 1 / -1;
+  background-color: #d5d5d5b8;
+  font-weight: 600;
+  color: #1D1816;
+}
+
+.theme-button:last-child:hover{
+  grid-column: 1 / -1;
+  background-color: #d5d5d5eb;
+  font-weight: 600;
+  color: #1D1816;
+}
+
+@media (max-width: 360px) {
+  .lobby-container {
+    padding: 10px;
+  }
+  
+  .theme-button {
+    padding: 12px 10px;
+    font-size: 13px;
+    min-height: 50px;
+    border-radius: 10px;
+  }
+  
+  .first-text {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  
+  .second-text {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  
+  .description {
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 600px) {
+  .themes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .theme-button {
+    font-size: 15px;
+    padding: 16px;
+    min-height: 60px;
+  }
+  
+  .first-text {
+    font-size: 22px;
+  }
+  
+  .second-text {
+    font-size: 18px;
+  }
+}
+@media (min-width: 600px) {
+  .lobby-container {
+    padding: 20px;
+  }
+  
+  .themes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  .theme-button {
+    font-size: 16px;
+    padding: 18px;
+    border-radius: 15px;
+    min-height: 70px;
+  }
+  
+  .theme-button:hover {
+    transform: translateY(-3px);
+    background-color: #1C1C1C;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  }
+  
+  .first-text {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .second-text {
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
+  
+  .description {
+    padding: 18px;
+    border-radius: 15px;
+    font-size: 16px;
+    max-width: 90%;
+  }
+}
+
+@media (min-width: 900px) {
+  .themes {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+  
+  .theme-button {
+    font-size: 18px;
+    padding: 22px 20px;
+    border-radius: 18px;
+    min-height: 80px;
+  }
+  
+  .theme-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+  }
+  
+  .first-text {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .second-text {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+  
+  .description {
+    padding: 20px;
+    border-radius: 18px;
+    font-size: 17px;
+    max-width: 800px;
+  }
+}
