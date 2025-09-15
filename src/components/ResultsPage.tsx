@@ -57,7 +57,7 @@ const ResultsPage: React.FC<ResultsPageProps> = (
                 </ul>
             </div>
             {/* Возврат в лобби */}
-            <button className="return-button" onClick={onReturn}>Вернуться в лобби</button>
+            <button className="return-button" onClick={onReturn}>Вернуться на главное меню</button>
         </div>
     );
 };

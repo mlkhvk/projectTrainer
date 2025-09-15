@@ -4,7 +4,7 @@
 3. Запустите проект: npm start
 
 ## Production
-В терминале по пути ..\my-app введите: docker build -t my-react-app . (билд) далее docker run -p 8080:8080 my-react-app (контейнер)
+В терминале по пути ..\my-app введите: docker build -t my-react-app . НЕ ЗАБУДТЬЕ УКАЗАТЬ ТОЧКУ (билд) далее docker run -p 80:80 my-react-app (контейнер)
 
 ## Как изменить время отсчета для кнокпи "Продолжить" в модальном окне:
 1. В файле ModalPage.tsx найдите строку 'const [countDown, setCountDown] = useState(5)'

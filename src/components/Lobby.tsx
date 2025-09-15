@@ -36,7 +36,7 @@ const Lobby: React.FC<LobbyProps> = ({onThemeSelect}) => {
           <button key={theme.id} //уникальный ключ  
           className='theme-button' onClick={() => onThemeSelect(theme.id)}> {/* передаем ID темы при клике */}
             {theme.name}</button> //отображаем название 
-        ))};
+        ))}
       </div>
     </div>
   )

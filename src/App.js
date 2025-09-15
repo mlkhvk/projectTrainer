@@ -41,8 +41,11 @@ function App() {
           <ResultsPage score={score} theme={selectedTheme} results={results} onReturn={returnToLobby} />
         )}
       </div>
-      <footer className='footer'>
-        <p>Текст текст текст</p>
+      <footer class="footer">
+        <div class="footer-content">
+          <p>ЯрГУ, Архитектура вычислительных систем, разработано <a href="https://t.me/mlkhvkk" target="_blank" class="footer-link">@mlkhvkk</a>. <span/>
+          По всем вопросам обращаться по адресу: <a href="mailto:sazhin_sv1@mail.ru" class="footer-link">sazhin_sv1@mail.ru</a></p>
+        </div>
       </footer>
     </div>
   );

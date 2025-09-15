@@ -23,10 +23,33 @@
 }
 
 .footer {
-  color: aliceblue;
+  white-space: nowrap;
+  font-family: 'Montserrat', sans-serif;  
+  text-align: left;
+  font-size: 16px;
+  padding: 10px 10px 10px 20px; 
+  color: rgb(199, 199, 199);
   background: linear-gradient(90deg, #1d181696, #363230ae, #afaeaeae);
   margin-top: auto;
   width: 100%;
+  box-sizing: border-box;
+}
+.footer-content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.footer-link {
+  color: rgb(243, 243, 243); 
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  color: #29b6f6; 
+  text-decoration: underline;
 }
 @media (max-width: 768px) {
   .wrapper {
